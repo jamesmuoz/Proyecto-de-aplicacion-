@@ -1,0 +1,19 @@
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Variables de entorno (contienen contraseñas)
+.env
+
+# Logs
+*.log
+
+# Flutter build
+mobile-flutter/build/
+mobile-flutter/.dart_tool/
+mobile-flutter/.flutter-plugins
+mobile-flutter/.flutter-plugins-dependencies
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
